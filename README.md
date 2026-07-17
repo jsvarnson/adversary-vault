@@ -1,8 +1,14 @@
 # Adversary Vault
 
-**Daggerheart™ Compatible.** Every adversary from the Daggerheart System Reference
-Document 1.0 as an Obsidian vault: 127 stat block notes, each with a print-ready tarot
-card and an SRD-book card.
+Every Daggerheart™ Compatible SRD adversary as an Obsidian vault — stat-block notes plus print-ready cards.
+
+![License](https://img.shields.io/badge/License-DPCGL-blue)
+![Daggerheart™ Compatible](https://img.shields.io/badge/Daggerheart%E2%84%A2-Compatible-8A2BE2)
+![SRD](https://img.shields.io/badge/SRD-1.0-informational)
+![Adversaries](https://img.shields.io/badge/adversaries-127-success)
+
+**Daggerheart™ Compatible.** All 127 adversaries from the Daggerheart System Reference
+Document 1.0, each as a stat-block note with a print-ready tarot card and an SRD-book card.
 
 ![Bear](Tarot%20Images/Bear.png)
 
