@@ -1,0 +1,10 @@
+views:
+  - type: cards
+    name: SRD
+    filters:
+      and:
+        - file.folder.contains("Adversaries")
+    imageFit: contain
+    image: note.image_srd
+    imageAspectRatio: 1
+    cardSize: 300

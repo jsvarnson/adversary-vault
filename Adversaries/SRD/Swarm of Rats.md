@@ -1,0 +1,38 @@
+---
+name: "Swarm of Rats"
+tier: 1
+type: "Horde (10/Hp)"
+description: "A skittering mass of ordinary rodents moving as one like a ravenous wave."
+motives_tactics: "Consume, obscure, swarm"
+difficulty: 10
+threshold_major: 6
+threshold_severe: 10
+hp: 6
+stress: 2
+attack: "-3"
+weapon: "Claws"
+weapon_range: "Melee"
+proficiency: 1
+damage_dice: "d8"
+damage_modifier: 2
+damage_type: "Physical"
+experience: null
+image_tarot: "[[Swarm_of_Rats.png]]"
+image_srd: "[[Swarm_of_Rats.srd.png]]"
+source: "SRD"
+---
+
+# SWARM OF RATS
+
+***Tier 1 Horde (10/HP)***  
+*A skittering mass of ordinary rodents moving as one like a ravenous wave.*  
+**Motives & Tactics:** Consume, obscure, swarm
+
+> **Difficulty:** 10 | **Thresholds:** 6/10 | **HP:** 6 | **Stress:** 2  
+> **ATK:** -3 | **Claws:** Melee | 1d8+2 phy  
+
+## FEATURES
+
+***Horde (1d4+1) - Passive:*** When the Swarm has marked half or more of their HP, their standard attack deals 1d4+1 physical damage instead.
+
+***In Your Face - Passive:*** All targets within Melee range have disadvantage on attacks against targets other than the Swarm.

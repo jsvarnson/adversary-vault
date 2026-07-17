@@ -1,0 +1,38 @@
+---
+name: "Cult Initiate"
+tier: 2
+type: "Minion"
+description: "A low-ranking cultist in simple robes, eager to gain power."
+motives_tactics: "Follow orders, gain power, seek forbidden knowledge"
+difficulty: 13
+threshold_major: null
+threshold_severe: null
+hp: 1
+stress: 1
+attack: "+0"
+weapon: "Ritual Dagger"
+weapon_range: "Melee"
+proficiency: 0
+damage_dice: "d0"
+damage_modifier: 5
+damage_type: "Physical"
+experience: null
+image_tarot: "[[Cult_Initiate.png]]"
+image_srd: "[[Cult_Initiate.srd.png]]"
+source: "SRD"
+---
+
+# CULT INITIATE
+
+***Tier 2 Minion***  
+*A low-ranking cultist in simple robes, eager to gain power.*  
+**Motives & Tactics:** Follow orders, gain power, seek forbidden knowledge
+
+> **Difficulty:** 13 | **Thresholds:** None | **HP:** 1 | **Stress:** 1  
+> **ATK:** 0 | **Ritual Dagger:** Melee | 5 phy  
+
+## FEATURES
+
+***Minion (6) - Passive:*** The Initiate is defeated when they take any damage. For every 6 damage a PC deals to the Initiate, defeat an additional Minion within range the attack would succeed against.
+
+***Group Attack - Action:*** Spend a Fear to choose a target and spotlight all Cult Initiates within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 5 physical damage each. Combine this damage.

@@ -1,0 +1,11 @@
+views:
+  - type: cards
+    name: Tarot
+    filters:
+      and:
+        - file.folder == "Adversaries"
+    order:
+      - file.name
+    image: note.image_tarot
+    cardSize: 300
+    imageAspectRatio: 1.65

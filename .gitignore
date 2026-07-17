@@ -1,0 +1,10 @@
+# Personal pane layout — not useful to anyone cloning this vault.
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Obsidian's local trash
+.trash/
+
+# OS noise
+Thumbs.db
+.DS_Store
